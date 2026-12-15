@@ -57,6 +57,7 @@ qa/lighthouse/
 .lighthouseci/
 test-results/
 playwright-report/
+.playwright-mcp/
 
 # Claude Code local state
 .claude/
