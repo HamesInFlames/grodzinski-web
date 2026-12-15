@@ -118,6 +118,9 @@ export const PRODUCT_IMAGE_FOLDERS = {
   'cherry-pie': 'menu/pies',
   'lemon-meringue-pie': 'menu/pies',
 
+  // menu/catering (Catering page, not the menu grid)
+  'scoop-platter': 'menu/catering',
+
   // ── Holiday menu ──────────────────────────────────────────────────────
   // holiday/rosh-sukkot-simchat
   'apple-cookies-rosh-hashanah': 'holiday/rosh-sukkot-simchat',
@@ -125,12 +128,25 @@ export const PRODUCT_IMAGE_FOLDERS = {
   'crown-challah': 'holiday/rosh-sukkot-simchat',
   'honey-loaf': 'holiday/rosh-sukkot-simchat',
   'gift-basket': 'holiday/rosh-sukkot-simchat',
+  'gift-basket-square': 'holiday/rosh-sukkot-simchat',
+  'gift-basket-rectangle': 'holiday/rosh-sukkot-simchat',
+  'gift-plate-shana-tova': 'holiday/rosh-sukkot-simchat',
+  'gift-plate-honeycomb': 'holiday/rosh-sukkot-simchat',
+  'round-challah': 'holiday/rosh-sukkot-simchat',
+  'honey-bundt-cake': 'holiday/rosh-sukkot-simchat',
+  'fancy-honey-cake': 'holiday/rosh-sukkot-simchat',
   'cookie-gift-box-rectangle': 'holiday/rosh-sukkot-simchat',
   'cookie-gift-box-square': 'holiday/rosh-sukkot-simchat',
+  'sukkah-house-chag-sameach': 'holiday/rosh-sukkot-simchat',
+  'torah-sukkot-cookies': 'holiday/rosh-sukkot-simchat',
 
   // holiday/hanukkah
   'chanukah-cookies-platter': 'holiday/hanukkah',
   'chanukah-sugar-cookies-dozen': 'holiday/hanukkah',
+  'donuts-1': 'holiday/hanukkah',
+  'donuts-2': 'holiday/hanukkah',
+  'donuts-3': 'holiday/hanukkah',
+  'donuts-4': 'holiday/hanukkah',
 
   // holiday/purim
   'hamantaschen-assorted': 'holiday/purim',

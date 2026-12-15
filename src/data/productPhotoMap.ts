@@ -166,15 +166,20 @@ const PHOTO_BY_ID: Record<string, Record<string, string>> = {
   // Reviewed in the photo audit: items flagged "missing" (wrong stand-in)
   // now show the photo-coming-soon placeholder until real photos exist.
   'rosh-sukkot-simchat': {
-    'Round Challah': 'photo-coming-soon.svg',
+    'Round Challah': 'holiday/rosh-sukkot-simchat/round-challah.webp',
     'Crown Challah': 'holiday/rosh-sukkot-simchat/crown-challah.webp',
     'Honey Loaf': 'holiday/rosh-sukkot-simchat/honey-loaf.webp',
-    'Honey Cake': 'photo-coming-soon.svg',
-    'Gift Baskets': 'holiday/rosh-sukkot-simchat/gift-basket.webp',
+    'Honey Bundt Cake': 'holiday/rosh-sukkot-simchat/honey-bundt-cake.webp',
+    'Fancy Honey Cake': 'holiday/rosh-sukkot-simchat/fancy-honey-cake.webp',
+    'Gift Basket': 'holiday/rosh-sukkot-simchat/gift-basket.webp',
+    'Gift Basket Square': 'holiday/rosh-sukkot-simchat/gift-basket-square.webp',
+    'Gift Basket Rectangle': 'holiday/rosh-sukkot-simchat/gift-basket-rectangle.webp',
+    'Gift Plate': 'holiday/rosh-sukkot-simchat/gift-plate-shana-tova.webp',
+    'Honeycomb Gift Plate': 'holiday/rosh-sukkot-simchat/gift-plate-honeycomb.webp',
     'Rectangle Cookie Box': 'holiday/rosh-sukkot-simchat/cookie-gift-box-rectangle.webp',
     'Square Cookie Box': 'holiday/rosh-sukkot-simchat/cookie-gift-box-square.webp',
-    'Sukkah House': 'photo-coming-soon.svg',
-    'Torah Cookie': 'photo-coming-soon.svg',
+    'Sukkah House': 'holiday/rosh-sukkot-simchat/sukkah-house-chag-sameach.webp',
+    'Sukkot & Simchat Torah Cookies': 'holiday/rosh-sukkot-simchat/torah-sukkot-cookies.webp',
   },
   'yom-kippur': {
     'Crown Babka': 'holiday/yom-kippur/crown-babka.webp',
@@ -184,14 +189,16 @@ const PHOTO_BY_ID: Record<string, Record<string, string>> = {
     'Gift Cookie Boxes': 'photo-coming-soon.svg',
   },
   hanukkah: {
-    Sufganiyot: 'holiday/hanukkah/sufganiyot.webp',
+    Sufganiyot: 'holiday/hanukkah/donuts-4.webp',
     'Cookie Boxes': 'photo-coming-soon.svg',
     Latkes: 'photo-coming-soon.svg',
   },
   // Dedicated Sufganiyot showcase on the Hanukkah detail page.
   'hanukkah-sufganiyot': {
-    'Classic Jelly': 'holiday/hanukkah/sufganiyot.webp',
-    Specialty: 'holiday/hanukkah/sufganiyot-specialty.webp',
+    'Donuts 1': 'holiday/hanukkah/donuts-1.webp',
+    'Donuts 2': 'holiday/hanukkah/donuts-2.webp',
+    'Donuts 3': 'holiday/hanukkah/donuts-3.webp',
+    'Donuts 4': 'holiday/hanukkah/donuts-4.webp',
   },
   purim: {
     'Hamantaschen (Assorted Flavours)': 'holiday/purim/hamantaschen-assorted.webp',
