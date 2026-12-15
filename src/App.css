@@ -70,7 +70,7 @@
   font-family: var(--font-serif);
   font-size: 5rem;
   font-weight: 700;
-  color: #C4AEA0;
+  color: var(--brown-500); /* was #C4AEA0 (2:1) — needs 3:1 as large text */
   line-height: 1;
   margin-bottom: 12px;
 }
@@ -91,6 +91,19 @@
   gap: 12px;
   justify-content: center;
   flex-wrap: wrap;
+}
+/* .btn--ghost is styled for dark surfaces (cream text); the 404 page is light. */
+.not-found .btn--ghost {
+  color: var(--color-blue-ink);
+  border-color: var(--color-blue-ink);
+}
+.not-found .btn--ghost:hover {
+  color: #fff;
+  background: var(--color-blue-ink);
+  border-color: var(--color-blue-ink);
+}
+.not-found .btn--ghost:focus-visible {
+  outline-color: var(--color-blue-ink);
 }
 
 /* Error boundary fallback */
@@ -2769,7 +2782,7 @@ a.footer__link:hover { color: var(--color-blue); opacity: 1; }
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: #fff;
-  background: var(--color-accent);
+  background: var(--color-gold-text); /* #765306 — 7.2:1 with white (accent gold was 3.25:1) */
   padding: 2px 8px;
   border-radius: 999px;
 }

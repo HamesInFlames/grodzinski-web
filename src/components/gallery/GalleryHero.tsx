@@ -93,16 +93,17 @@ export function GalleryHero({
         </button>
       </div>
 
-      <div className="gallery-hero-carousel__dots" role="tablist" aria-label="Slide indicator">
+      {/* Visual position indicator + mouse shortcut. Hidden from keyboard and
+          assistive tech: 27 dots at 6px cannot meet WCAG 2.5.8 target size, and
+          the labelled thumbnail buttons below provide the equivalent control. */}
+      <div className="gallery-hero-carousel__dots" aria-hidden="true">
         {items.map((item, idx) => (
           <button
             key={item.id}
             type="button"
-            role="tab"
+            tabIndex={-1}
             className={`gallery-hero-carousel__dot${idx === activeIndex ? ' is-active' : ''}`}
             onClick={() => onDotClick(idx)}
-            aria-label={`Go to slide ${idx + 1}`}
-            aria-current={idx === activeIndex ? 'true' : undefined}
           />
         ))}
       </div>
