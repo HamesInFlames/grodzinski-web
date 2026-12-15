@@ -25,8 +25,11 @@ delivers straight to email via a hosted relay (see [Forms](#forms)).
 | Path | Page | Notes |
 |---|---|---|
 | `/` | Home | |
-| `/menu` | Menu hub | **Currently a "Coming Soon" placeholder** on production |
-| `/holidays` | Holidays hub | **Currently a "Coming Soon" placeholder** on production |
+| `/menu` | Menu hub | Six category cards |
+| `/menu/:group` | Menu category | `breads`, `challah-bilkas`, `cakes-loaf`, `cookies-sweets`, `danishes-babkas`, `pies` (`/menu/challah` → `/menu/challah-bilkas`) |
+| `/holidays` | Holidays hub | Six holiday cards |
+| `/holidays/:occasion` | Holiday detail | `rosh-sukkot-simchat`, `yom-kippur`, `hanukkah`, `purim`, `shavuot`, `celebration` |
+| `/price-list` | Price list | Printable list of regular + holiday prices |
 | `/catering` | Catering | |
 | `/about` | About | |
 | `/visit` | Visit Us | Location, hours, map, and contact form |
@@ -34,11 +37,9 @@ delivers straight to email via a hosted relay (see [Forms](#forms)).
 | `/locations`, `/contact` → `/visit` | redirect | |
 | `*` | 404 | |
 
-> **Menu & Holidays are intentionally placeholders.** While James finalizes
-> the product catalog, the production branch (`live-build`) ships "Coming Soon"
-> pages for `/menu` and `/holidays`, and all of their sub-routes redirect back
-> to the hub. The full configurator-style menu lives on `main` (work in
-> progress). See [Branches](#branches).
+> **Production status (Dec 2026):** `live-build` (production) serves the full
+> Holidays pages but still shows a "Coming Soon" placeholder for `/menu`.
+> `main` has the finished configurator menu. See [Branches](#branches).
 
 ### Key features
 
@@ -48,7 +49,8 @@ delivers straight to email via a hosted relay (see [Forms](#forms)).
   imagery paired with clickable variant lists and per-variant pricing.
 - **Cross-site nav** — a persistent "Visit Tova's Bakery" button linking to the
   sister bakery.
-- **Dietary tags** — Pareve / Dairy only (Gluten Free was removed).
+- **Dietary tags** — Pareve / Dairy only (Gluten Free was removed). Shown as
+  labels; there is no filter UI.
 - **Accessibility baseline** — skip-link, semantic landmarks, reduced-motion
   support, and an axe-core test pass (see [Testing](#9-testing)).
 
@@ -64,9 +66,7 @@ delivers straight to email via a hosted relay (see [Forms](#forms)).
 | Styling | Tailwind CSS **3** + hand-written CSS (`src/App.css`, `src/menu-redesign.css`) |
 | Animation | **`motion`** (the Motion package — *not* `framer-motion`; do not install the latter) |
 | Icons | `lucide-react` |
-| State | Zustand (persisted dietary filters — `src/stores/filterStore.ts`) |
-| Search | Fuse.js (client-side fuzzy search) |
-| Carousels / drawers | `embla-carousel-react` + `vaul` (**not Swiper**) |
+| Carousels | `embla-carousel-react` (**not Swiper**) |
 | Image pipeline | `vite-imagetools` (opt-in `?product` / `?thumb` imports) |
 | Forms | **Web3Forms** hosted email relay (no backend) |
 
@@ -129,23 +129,24 @@ src/
   components/                  Cross-cutting UI
     Navbar.jsx, Footer.jsx, KosherBanner.tsx, TovaButton.tsx,
     ContactForm.jsx, GoogleMap.jsx, AnimationWrappers.jsx,
-    ErrorBoundary.jsx, LoadingFallback.jsx,
-    catalog/, filters/, layout/, ui/
+    ErrorBoundary.jsx, LoadingFallback.jsx, NavDropdown.tsx,
+    PhotoSlideshow.tsx, gallery/, layout/, menu/
   pages/                       Top-level pages (.jsx)
-    Home, About, Catering, VisitUs, NotFound
+    Home, About, Catering, VisitUs, PriceList, NotFound
   routes/                      Nested /menu + /holidays routes (.tsx)
-    MenuLayout, MenuHub, HolidaysLayout, HolidaysHub, ...
+    MenuLayout, MenuHub, GroupPage, HolidaysHub, HolidayDetailPage, ...
   data/
+    menuDisplay.ts             Menu + holiday sections shown on the site
+    productPhotoMap.ts         Item name → photo path overrides
+    priceList.ts               /price-list content
     products.ts                Catalog types + helpers (DietaryTag, etc.)
     products.generated.ts      AUTO-GENERATED — do not hand-edit
-    galleryCategories.ts       Gallery filter categories
-  stores/filterStore.ts        Zustand (persisted dietary filters)
+    galleryItems.ts            Home custom-cake gallery
   lib/sendContactMessage.js    Web3Forms POST helper
 
 public/images/                 Site assets (logos, product/home photos, certs)
 scripts/                       Build-time + photo tooling (see Data pipeline)
-tests/                         Playwright specs
-tools/                         One-off photo-pipeline scripts (out of build)
+tests/                         Playwright specs (smoke + axe a11y)
 tasks/                         Project status / decisions log
 ```
 
@@ -165,9 +166,10 @@ grodzinski_products.csv  ──►  node scripts/generate-catalog.mjs  ──►
    `public/images/products/`.
 3. To refresh prices only, use `npm run sync-prices`.
 
-Supporting image tooling also lives in `scripts/` (`generate-lqip.mjs`,
-`optimize-product-images.mjs`, `wire-images.mjs`) and `tools/` (rembg/relight
-scripts) — these are one-off helpers, not part of `npm run build`.
+Supporting image tooling also lives in `scripts/`
+(`organize-product-images.mjs`, `product-image-folders.mjs`,
+`build-photo-audit.mjs` via `npm run audit-photos`). These are one-off
+helpers, not part of `npm run build`.
 
 ---
 
@@ -203,7 +205,8 @@ The QA harness runs against a running build via Playwright:
 | `@lhci/cli` (Lighthouse CI) | Performance / SEO budgets |
 
 ```bash
-npx playwright test          # e2e + a11y
+npm run build && npm run preview   # serves dist/ on :4173 (keep running)
+npx playwright test          # e2e + a11y, at 1440px and 375px
 npx lhci autorun             # Lighthouse (if configured)
 ```
 
@@ -224,20 +227,14 @@ npx lhci autorun             # Lighthouse (if configured)
 
 | Branch | Role |
 |---|---|
-| **`live-build`** | **Production.** Menu & Holidays are "Coming Soon" placeholders while the catalog is finalized. |
-| `main` | Full menu/holidays build — work in progress; not yet finished. |
+| **`live-build`** | **Production.** Holidays are live; `/menu` is still a "Coming Soon" placeholder. |
+| `main` | Full site including the finished menu. Merging it into `live-build` puts the menu live. |
 
-### Pre-launch checklist (favicons)
+### Favicons
 
-Favicons referenced by `index.html` should be generated before launch
-(currently 404):
-
-- `public/favicon.ico` (16/32/48), `favicon-16x16.png`, `favicon-32x32.png`
-- `favicon-180x180.png` (Apple touch), `favicon-192x192.png`,
-  `favicon-512x512.png` (Android)
-
-Generate with [realfavicongenerator.net](https://realfavicongenerator.net/)
-from `public/images/home/logo.png`, background `#faf7f2`.
+The favicon suite (`favicon-16x16.png` … `favicon-512x512.png`) and
+`site.webmanifest` are in `public/`. Re-generate them from
+`public/images/home/logo.png` (background `#faf7f2`) if the logo changes.
 
 ---
 
@@ -250,14 +247,15 @@ Common "how do I change…" tasks:
   only). Commit the regenerated `products.generated.ts`. See
   [Data pipeline](#7-data-pipeline).
 - **Swap a product photo** — drop the new image at
-  `public/images/products/<slug>.webp` (run `scripts/optimize-product-images.mjs`
-  to optimize) and confirm the slug→photo mapping in `generate-catalog.mjs`.
+  `public/images/products/menu/<group>/` or `holiday/<occasion>/` as `.webp`,
+  register it in `scripts/product-image-folders.mjs`, and point the item at
+  it in `src/data/productPhotoMap.ts`.
 - **Update hours / address / phone / email** — edit the Visit Us page
   (`src/pages/VisitUs.jsx`) and `src/data/bakeryLocation.js`.
 - **Edit holiday offerings** — update the holidays data/routes under
   `src/routes/` and `src/data/`.
-- **Bring the Menu/Holidays pages back online** — merge the finished `main`
-  build into `live-build` (replacing the "Coming Soon" hubs).
+- **Bring the Menu page online** — merge `main` into `live-build`
+  (replacing the "Coming Soon" menu hub).
 - **Where the contact form goes** — change the recipient by reissuing the
   Web3Forms key for a different inbox; update `VITE_WEB3FORMS_ACCESS_KEY`.
 

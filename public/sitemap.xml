@@ -11,8 +11,73 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://grodzinskinorthbakery.com/gallery</loc>
+    <loc>https://grodzinskinorthbakery.com/menu/breads</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://grodzinskinorthbakery.com/menu/challah-bilkas</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://grodzinskinorthbakery.com/menu/cakes-loaf</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://grodzinskinorthbakery.com/menu/cookies-sweets</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://grodzinskinorthbakery.com/menu/danishes-babkas</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://grodzinskinorthbakery.com/menu/pies</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://grodzinskinorthbakery.com/holidays</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://grodzinskinorthbakery.com/holidays/rosh-sukkot-simchat</loc>
     <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://grodzinskinorthbakery.com/holidays/yom-kippur</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://grodzinskinorthbakery.com/holidays/hanukkah</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://grodzinskinorthbakery.com/holidays/purim</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://grodzinskinorthbakery.com/holidays/shavuot</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://grodzinskinorthbakery.com/holidays/celebration</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://grodzinskinorthbakery.com/price-list</loc>
+    <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
