@@ -6,11 +6,13 @@ const ROUTES = [
   { path: '/menu', name: 'menu' },
   { path: '/menu/challah-bilkas', name: 'category' },
   { path: '/holidays', name: 'holidays-hub' },
-  { path: '/holidays/rosh-hashanah', name: 'holidays-occasion' },
+  { path: '/holidays/rosh-sukkot-simchat', name: 'holidays-occasion' },
   { path: '/gallery', name: 'gallery' },
   { path: '/catering', name: 'catering' },
   { path: '/about', name: 'about' },
   { path: '/visit', name: 'visit' },
+  { path: '/price-list', name: 'price-list' },
+  { path: '/this-page-does-not-exist', name: 'not-found' },
 ];
 
 for (const route of ROUTES) {
