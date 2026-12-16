@@ -226,7 +226,7 @@ export const PRICE_GROUPS: PriceGroup[] = [
           { name: 'Chocolate Danish', price: 'from $2.80', note: 'Danish $2.80 · Filled danish/croissant $4.25' },
           { name: 'Icy Buns', price: '$13.99' },
           { name: 'Assorted Danish', price: 'from $2.80', note: 'Danish $2.80 · Berry/cherry $4.25 · Cheese $4.65' },
-          { name: 'Bufolo Danish', price: '$4.25' },
+          { name: 'Buffalo Danish', price: '$4.25' },
           { name: 'Poppy Danish', price: 'from $2.80', note: 'Medium danish price' },
           { name: 'Conchas', price: 'Ask in store' },
         ],
