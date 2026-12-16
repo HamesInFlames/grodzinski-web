@@ -166,10 +166,10 @@ const PHOTO_BY_ID: Record<string, Record<string, string>> = {
   // Reviewed in the photo audit: items flagged "missing" (wrong stand-in)
   // now show the photo-coming-soon placeholder until real photos exist.
   'rosh-sukkot-simchat': {
-    'Round Challah': 'photo-coming-soon.svg',
+    'Round Challah': 'holiday/rosh-sukkot-simchat/round-challah.webp',
     'Crown Challah': 'holiday/rosh-sukkot-simchat/crown-challah.webp',
     'Honey Loaf': 'holiday/rosh-sukkot-simchat/honey-loaf.webp',
-    'Honey Cake': 'photo-coming-soon.svg',
+    'Honey Cake': 'holiday/rosh-sukkot-simchat/honey-cake-bundt.webp',
     'Gift Baskets': 'holiday/rosh-sukkot-simchat/gift-basket.webp',
     'Rectangle Cookie Box': 'holiday/rosh-sukkot-simchat/cookie-gift-box-rectangle.webp',
     'Square Cookie Box': 'holiday/rosh-sukkot-simchat/cookie-gift-box-square.webp',
@@ -178,15 +178,16 @@ const PHOTO_BY_ID: Record<string, Record<string, string>> = {
   },
   'yom-kippur': {
     'Crown Babka': 'holiday/yom-kippur/crown-babka.webp',
-    'Honey Loaf': 'photo-coming-soon.svg',
-    'Honey Cake': 'photo-coming-soon.svg',
-    'Gift Baskets': 'photo-coming-soon.svg',
-    'Gift Cookie Boxes': 'photo-coming-soon.svg',
+    'Honey Loaf': 'holiday/rosh-sukkot-simchat/honey-loaf.webp',
+    'Honey Cake': 'holiday/rosh-sukkot-simchat/honey-cake-bundt.webp',
+    'Gift Baskets': 'holiday/rosh-sukkot-simchat/gift-basket.webp',
+    'Gift Cookie Boxes': 'holiday/rosh-sukkot-simchat/cookie-gift-box-rectangle.webp',
   },
   hanukkah: {
     Sufganiyot: 'holiday/hanukkah/sufganiyot.webp',
     'Cookie Boxes': 'photo-coming-soon.svg',
-    Latkes: 'photo-coming-soon.svg',
+    // shortcut: stock placeholder photo, replace with the bakery's own latkes photo
+    Latkes: 'holiday/hanukkah/latkes.webp',
   },
   // Dedicated Sufganiyot showcase on the Hanukkah detail page.
   'hanukkah-sufganiyot': {

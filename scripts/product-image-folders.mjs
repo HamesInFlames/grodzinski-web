@@ -127,10 +127,13 @@ export const PRODUCT_IMAGE_FOLDERS = {
   'gift-basket': 'holiday/rosh-sukkot-simchat',
   'cookie-gift-box-rectangle': 'holiday/rosh-sukkot-simchat',
   'cookie-gift-box-square': 'holiday/rosh-sukkot-simchat',
+  'round-challah': 'holiday/rosh-sukkot-simchat',
+  'honey-cake-bundt': 'holiday/rosh-sukkot-simchat',
 
   // holiday/hanukkah
   'chanukah-cookies-platter': 'holiday/hanukkah',
   'chanukah-sugar-cookies-dozen': 'holiday/hanukkah',
+  'latkes': 'holiday/hanukkah',
 
   // holiday/purim
   'hamantaschen-assorted': 'holiday/purim',
