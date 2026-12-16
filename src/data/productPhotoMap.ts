@@ -149,7 +149,7 @@ const PHOTO_BY_ID: Record<string, Record<string, string>> = {
     'Icy Buns': 'menu/danishes-babkas/cinnamon-bun.webp',
     // The four Circle Danishes are merged into one "Assorted Danish" tile.
     'Assorted Danish': 'menu/danishes-babkas/assorted-danish.webp',
-    'Bufolo Danish': 'menu/danishes-babkas/chocolate-bufolo-danish.webp',
+    'Buffalo Danish': 'menu/danishes-babkas/chocolate-bufolo-danish.webp',
     'Poppy Danish': 'menu/danishes-babkas/poppy-danish.webp',
     Conchas: 'menu/danishes-babkas/concha-assorted.webp',
     // Babka section is a single "Assorted" tile.
