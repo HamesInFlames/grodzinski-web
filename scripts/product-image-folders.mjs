@@ -152,6 +152,7 @@ export const PRODUCT_IMAGE_FOLDERS = {
   // holiday/purim
   'hamantaschen-assorted': 'holiday/purim',
   'hamantaschen-dozen': 'holiday/purim',
+  'mishloach-manot': 'holiday/purim',
 
   // holiday/shavuot
   'cheesecake-classic': 'holiday/shavuot',

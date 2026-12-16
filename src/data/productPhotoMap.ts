@@ -203,7 +203,7 @@ const PHOTO_BY_ID: Record<string, Record<string, string>> = {
   },
   purim: {
     'Hamantaschen (Assorted Flavours)': 'holiday/purim/hamantaschen-assorted.webp',
-    'Mishloach Manot': 'photo-coming-soon.svg',
+    'Mishloach Manot': 'holiday/purim/mishloach-manot.webp',
   },
   shavuot: {
     'Assorted Cheesecake': 'holiday/shavuot/assorted-cheesecake.webp',
