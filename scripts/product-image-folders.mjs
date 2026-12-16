@@ -143,6 +143,7 @@ export const PRODUCT_IMAGE_FOLDERS = {
   // holiday/hanukkah
   'chanukah-cookies-platter': 'holiday/hanukkah',
   'chanukah-sugar-cookies-dozen': 'holiday/hanukkah',
+  'latkes': 'holiday/hanukkah',
   'donuts-1': 'holiday/hanukkah',
   'donuts-2': 'holiday/hanukkah',
   'donuts-3': 'holiday/hanukkah',
@@ -151,6 +152,7 @@ export const PRODUCT_IMAGE_FOLDERS = {
   // holiday/purim
   'hamantaschen-assorted': 'holiday/purim',
   'hamantaschen-dozen': 'holiday/purim',
+  'mishloach-manot': 'holiday/purim',
 
   // holiday/shavuot
   'cheesecake-classic': 'holiday/shavuot',

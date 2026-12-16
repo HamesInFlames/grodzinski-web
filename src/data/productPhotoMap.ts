@@ -183,15 +183,16 @@ const PHOTO_BY_ID: Record<string, Record<string, string>> = {
   },
   'yom-kippur': {
     'Crown Babka': 'holiday/yom-kippur/crown-babka.webp',
-    'Honey Loaf': 'photo-coming-soon.svg',
-    'Honey Cake': 'photo-coming-soon.svg',
-    'Gift Baskets': 'photo-coming-soon.svg',
-    'Gift Cookie Boxes': 'photo-coming-soon.svg',
+    'Honey Loaf': 'holiday/rosh-sukkot-simchat/honey-loaf.webp',
+    'Honey Cake': 'holiday/rosh-sukkot-simchat/honey-bundt-cake.webp',
+    'Gift Baskets': 'holiday/rosh-sukkot-simchat/gift-basket.webp',
+    'Gift Cookie Boxes': 'holiday/rosh-sukkot-simchat/cookie-gift-box-rectangle.webp',
   },
   hanukkah: {
     Sufganiyot: 'holiday/hanukkah/donuts-4.webp',
     'Cookie Boxes': 'photo-coming-soon.svg',
-    Latkes: 'photo-coming-soon.svg',
+    // shortcut: stock placeholder photo, replace with the bakery's own latkes photo
+    Latkes: 'holiday/hanukkah/latkes.webp',
   },
   // Dedicated Sufganiyot showcase on the Hanukkah detail page.
   'hanukkah-sufganiyot': {
@@ -202,7 +203,7 @@ const PHOTO_BY_ID: Record<string, Record<string, string>> = {
   },
   purim: {
     'Hamantaschen (Assorted Flavours)': 'holiday/purim/hamantaschen-assorted.webp',
-    'Mishloach Manot': 'photo-coming-soon.svg',
+    'Mishloach Manot': 'holiday/purim/mishloach-manot.webp',
   },
   shavuot: {
     'Assorted Cheesecake': 'holiday/shavuot/assorted-cheesecake.webp',
