@@ -32,6 +32,12 @@ export interface HolidayShowcase {
   photoGroupId?: string;
   /** Noun used in the showcase "— N …" subhead. Defaults to "specialty". */
   flavourNoun?: string;
+  /**
+   * Single label shown for every item in place of its own name (e.g. a set of
+   * unnamed photos that should all just read "Donuts"). `items` still supplies
+   * the unique keys used for photo lookups.
+   */
+  itemLabel?: string;
   items: string[];
 }
 
@@ -205,10 +211,25 @@ export const HOLIDAY_SECTIONS: HolidayDisplaySection[] = [
     title: 'Rosh Hashanah / Sukkot / Simchat Torah',
     hebrew: '\u05e8\u05d0\u05e9 \u05d4\u05e9\u05e0\u05d4 \u00b7 \u05e1\u05d5\u05db\u05d5\u05ea \u00b7 \u05e9\u05de\u05d7\u05ea \u05ea\u05d5\u05e8\u05d4',
     description:
-      'Round and crown challahs, honey loaf and cake, gift baskets and cookie boxes, plus festive Sukkah houses and Torah cookies for the High Holidays.',
+      'Round and crown challahs, honey loaf and honey cakes, gift baskets, gift plates and cookie boxes, plus festive Sukkah houses and Sukkot & Simchat Torah cookies for the High Holidays.',
     photo: 'holiday-rosh-sukkot-simchat.jpg',
-    image: '/images/products/holiday/rosh-sukkot-simchat/rosh-hashanah-round-challah.webp',
-    items: ['Round Challah', 'Crown Challah', 'Honey Loaf', 'Honey Cake', 'Gift Baskets', 'Rectangle Cookie Box', 'Square Cookie Box', 'Sukkah House', 'Torah Cookie'],
+    image: '/images/products/holiday/rosh-sukkot-simchat/round-challah.webp',
+    items: [
+      'Round Challah',
+      'Crown Challah',
+      'Honey Loaf',
+      'Honey Bundt Cake',
+      'Fancy Honey Cake',
+      'Gift Basket',
+      'Gift Basket Square',
+      'Gift Basket Rectangle',
+      'Gift Plate',
+      'Honeycomb Gift Plate',
+      'Rectangle Cookie Box',
+      'Square Cookie Box',
+      'Sukkah House',
+      'Sukkot & Simchat Torah Cookies',
+    ],
   },
   {
     id: 'yom-kippur',
@@ -233,8 +254,9 @@ export const HOLIDAY_SECTIONS: HolidayDisplaySection[] = [
       {
         heading: 'Sufganiyot',
         photoGroupId: 'hanukkah-sufganiyot',
-        flavourNoun: 'variety',
-        items: ['Classic Jelly', 'Specialty'],
+        flavourNoun: 'photo',
+        itemLabel: 'Donuts',
+        items: ['Donuts 1', 'Donuts 2', 'Donuts 3', 'Donuts 4'],
       },
       {
         heading: 'Our Selection',
