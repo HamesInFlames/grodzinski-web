@@ -175,13 +175,13 @@ const relUrl = (file) => (file ? encodeURI(`${REL_BASE}/${file}`) : null);
 
 const siteItems = []; // {id,pageId,page,section,name,breadcrumb,file,exists,kind}
 const seenIds = new Set();
-function addSite(pageId, page, section, ns, name, kind) {
+function addSite(pageId, page, section, ns, name, kind, label) {
   const id = `${pageId}|${ns}|${slugify(name)}`;
   if (seenIds.has(id)) return; // same item listed in items[] and a showcase
   seenIds.add(id);
   const file = photoMap.get(`${ns}::${slugify(name)}`) || null;
   siteItems.push({
-    id, pageId, page, section, name, kind, ns,
+    id, pageId, page, section, name, kind, ns, label,
     breadcrumb: kind === 'menu' ? `Menu › ${page} › ${section}` : `Holidays › ${page}` + (section ? ` › ${section}` : ''),
     file, exists: file ? onDisk.has(file) : false,
     photoRel: file ? relUrl(file) : null,
@@ -192,7 +192,7 @@ for (const g of MENU_GROUPS) {
 }
 for (const h of HOLIDAY_SECTIONS) {
   for (const n of h.items) addSite(h.id, h.title, '', h.id, n, 'holiday');
-  for (const sc of h.showcases || []) for (const n of sc.items) addSite(h.id, h.title, sc.heading, sc.photoGroupId || h.id, n, 'holiday');
+  for (const sc of h.showcases || []) for (const n of sc.items) addSite(h.id, h.title, sc.heading, sc.photoGroupId || h.id, n, 'holiday', sc.itemLabel);
 }
 
 // Hero / assorted images referenced from menuDisplay (not per-item).
@@ -269,6 +269,11 @@ for (const it of siteItems) {
   let via = '';
   if (!e && it.kind === 'holiday' && it.section) {
     e = priceEntries.get(priceKey(it.pageId, '', `${it.name} ${it.section}`));
+    if (e) via = `price name "${e.p.name}"`;
+  }
+  // Photo-only showcase keys ("Donuts 1") display as their itemLabel ("Donuts"), so price them under that.
+  if (!e && it.label) {
+    e = priceEntries.get(priceKey(it.pageId, '', `${it.label} ${it.section}`));
     if (e) via = `price name "${e.p.name}"`;
   }
   if (e) e.used = true;

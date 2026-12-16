@@ -329,10 +329,7 @@ export const PRICE_HOLIDAY_SECTIONS: PriceHolidaySection[] = [
     title: 'Hanukkah',
     note: HOLIDAY_EXTRAS_NOTE,
     items: [
-      { name: 'Donuts 1 Sufganiyot', price: 'from $2.95', note: 'Jelly sufganiyot and iced donuts $2.95 · Specialty from $4.50' },
-      { name: 'Donuts 2 Sufganiyot', price: 'from $2.95', note: 'Jelly sufganiyot and iced donuts $2.95 · Specialty from $4.50' },
-      { name: 'Donuts 3 Sufganiyot', price: 'from $2.95', note: 'Jelly sufganiyot and iced donuts $2.95 · Specialty from $4.50' },
-      { name: 'Donuts 4 Sufganiyot', price: 'from $2.95', note: 'Jelly sufganiyot and iced donuts $2.95 · Specialty from $4.50' },
+      { name: 'Donuts Sufganiyot', price: 'from $2.95', note: 'Jelly sufganiyot and iced donuts $2.95 · Specialty from $4.50' },
       { name: 'Classic Jelly Sufganiyot', price: '$2.95' },
       { name: 'Specialty Sufganiyot', price: 'from $4.50', note: 'Boston cream $4.50 · Fancy $6.95' },
       { name: 'Cookie Boxes', price: 'from $10.50', note: 'Cookie box $10.50 · Gift boxes listed below' },
