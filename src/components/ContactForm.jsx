@@ -160,8 +160,9 @@ export default function ContactForm({
       )}
 
       <p className="contact-form__privacy">
-        We use your details only to reply to you. Our form service may store
-        them outside Canada. See our <Link to="/privacy">Privacy Policy</Link>.
+        We use your details only to reply to you. Web3Forms delivers your
+        message and may store it outside Canada. See
+        our <Link to="/privacy">Privacy Policy</Link>.
       </p>
 
       <button 

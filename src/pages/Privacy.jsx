@@ -39,6 +39,11 @@ export default function Privacy() {
           <li>whatever you write in your message.</li>
         </ul>
         <p>
+          Web3Forms, the service that delivers the form, may also record
+          technical details such as your IP address, browser, the time you sent
+          the message and the page you came from.
+        </p>
+        <p>
           Please don&rsquo;t include payment card numbers or other sensitive
           information. This website does not take orders or payments, and it has
           no customer accounts.
@@ -51,10 +56,13 @@ export default function Privacy() {
           rent your information.
         </p>
         <p>
-          By sending the form, you agree to us using your information this way.
+          By sending the form, you agree to us collecting, using and sharing
+          your information as this policy describes.
           If you would rather not use it, call us at{" "}
           <a href="tel:9058821350">(905) 882-1350</a> or visit the bakery. You
-          can withdraw your consent at any time by contacting us.
+          can withdraw your consent at any time by contacting us, subject to
+          legal limits and reasonable notice. If you do, we may not be able to
+          finish helping with your enquiry.
         </p>
 
         <h2>Services that help run this website</h2>
@@ -62,8 +70,8 @@ export default function Privacy() {
         <ul>
           <li>
             <strong>Web3Forms</strong> delivers contact form messages to our
-            email inbox. It also stores a copy and checks messages for spam,
-            which can involve your email address and IP address.
+            email inbox and stores a copy. Its spam-filtering providers may
+            receive your email address and IP address.
           </li>
           <li>
             <strong>Cloudflare and Railway</strong> deliver and host the website.
@@ -100,8 +108,8 @@ export default function Privacy() {
         <h2>How long we keep it</h2>
         <p>
           We keep your message only as long as we need it to deal with your
-          enquiry or to meet a legal requirement. Web3Forms deletes its stored
-          copy automatically, by default within three years. You can ask us to
+          enquiry or to meet a legal requirement. Web3Forms keeps its copy
+          for up to three years, then deletes it automatically. You can ask us to
           delete your information sooner.
         </p>
 
@@ -115,9 +123,11 @@ export default function Privacy() {
 
         <h2>Your rights</h2>
         <p>
-          You can ask to see the personal information we hold about you, correct
-          it, or have it deleted. Write to the contact below and we will reply
-          within 30 days. We may need to confirm who you are first.
+          You can ask to see the personal information we hold about you, how we
+          have used it and who we have shared it with. You can also ask us to
+          correct or delete it. Write to the contact below and we will reply
+          within 30 days. We may need to confirm who you are first. If the law
+          prevents us from doing what you ask, we will tell you why.
         </p>
 
         <h2>Questions or complaints</h2>
@@ -131,6 +141,9 @@ export default function Privacy() {
           <br />
           <a href={`mailto:${PRIVACY_EMAIL}`}>{PRIVACY_EMAIL}</a>
         </address>
+        <p>
+          This address is an inbox at Tova&rsquo;s Bakery, which Chris also owns.
+        </p>
         <p>
           If we can&rsquo;t resolve your concern, you can contact the{" "}
           <a href="https://www.priv.gc.ca/en/report-a-concern/" target="_blank" rel="noopener noreferrer">
