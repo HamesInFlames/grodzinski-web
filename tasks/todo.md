@@ -1,15 +1,16 @@
 # Tasks — Grodzinski Bakery website
 
 ## In progress
-- [ ] **Put the Menu live:** merge `claude/elegant-bohr-tc12y2` (or `main` once it's merged there) into `live-build`. Railway auto-deploys `live-build`, so this needs James's go-ahead.
+- [ ] Merge `claude/elegant-bohr-tc12y2` into `main` (deploys to production): privacy page, accessibility fixes, sitemap. Full list: `tasks/launch-checklist.md`.
+- [ ] Launch: review launch-review.html, export decisions JSON
+- [ ] crown-challah.webp and crown-babka.webp are byte-identical. One item shows the wrong photo; reshoot or replace one.
+- [ ] Prices "Ask in store" (no POS match): Square Sesame, Raisin, Streusel challah; Bilkas Water, Whole Wheat, Sourdough, Raisin, Streusel; Personal Desserts; Conchas.
+- [ ] Prices assumed from nearest POS row (verify in store): Cakes Lemon/Red Velvet/Carrot/Checkerboard; Assorted Cheese; Assorted Bourekas; Apple Streusel; Danishes; Poppy Danish; Whole Wheat Challah.
+- [ ] POS price conflicts (lower shown as "from"): Rosh cookie boxes, cookie kit, honey jars, plates; Chanukah cookie kit; Purim vs Mishloach Manot bowls/baskets/bag.
 
 ## Blocked (waiting on client / James)
-- [ ] Missing photos (placeholder logo showing):
-  - Yom Kippur: Honey Loaf, Honey Cake, Gift Baskets, Gift Cookie Boxes. Rosh Hashanah has real photos of these products (`honey-loaf.webp`, `honey-bundt-cake.webp`, `gift-basket.webp`, `cookie-gift-box-*.webp`). Decide whether to reuse them.
-  - Hanukkah: Cookie Boxes, Latkes · Purim: Mishloach Manot · Loaf: Orange, Lemon Poppy
-- [ ] Pesach product list (not in the Square export; Carolina adds seasonally). Pesach is not on the site.
-- [ ] Kosher-term spelling: confirm "Chalav Yisroel" vs "Cholov Yisroel" (marquee uses "Chalav").
-- [ ] Contact email: the site shows `north@grodzbakery.com`, and the Web3Forms key sends to `info@grodzbakery.com`. Confirm both are right.
+- [ ] Photos: Orange loaf, Lemon Poppy loaf, Hanukkah Cookie Boxes. Latkes uses a stock photo and Yom Kippur Honey Cake a stand-in.
+- [ ] Instagram and Facebook links; kosher spelling and email confirmation; price list corrections; policy approval.
 
 ## Nice to have
 - [ ] Redirect old holiday URLs (`/holidays/rosh-hashanah`, `/holidays/chanukah`, ...) to the new slugs, if any were shared or indexed. Today they render "Holiday not found".
@@ -21,3 +22,4 @@
 - [x] 2026-12-15: Cleared all axe WCAG 2.2 AA violations at 1440px and 375px
 - [x] 2026-12-15: Tests updated to the current routes (62/62 passing)
 - [x] 2026-12-15: Sitemap and README updated
+- [x] 2026-12-28: Privacy policy page drafted. Pesach dropped (bakery is closed for it).

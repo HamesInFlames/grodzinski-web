@@ -12,6 +12,7 @@ const ROUTES = [
   { path: '/about', name: 'about' },
   { path: '/visit', name: 'visit' },
   { path: '/price-list', name: 'price-list' },
+  { path: '/privacy', name: 'privacy' },
   { path: '/this-page-does-not-exist', name: 'not-found' },
 ];
 

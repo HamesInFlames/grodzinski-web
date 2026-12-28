@@ -4664,7 +4664,7 @@ html, body {
 .kosher-banner__track {
   display: flex;
   width: max-content;
-  animation: marquee-scroll 50s linear infinite;
+  animation: marquee-scroll 36s linear infinite;
   height: 100%;
   align-items: center;
 }
@@ -5516,26 +5516,16 @@ html, body {
    COMING SOON — Placeholder pages
    ============================== */
 
-.menu-layout,
-.holidays-layout {
-  display: flex;
-  flex-direction: column;
-  min-height: calc(100vh - 112px);
-}
-
 .coming-soon {
   display: flex;
   align-items: center;
   justify-content: center;
-  flex: 1;
-  padding: 64px 24px;
+  min-height: 60vh;
+  padding: 80px 24px;
   background: var(--bg-section, #FAF6EE);
 }
 
 .coming-soon__inner {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
   text-align: center;
   max-width: 520px;
 }
@@ -5581,17 +5571,45 @@ html, body {
   transform: translateY(-1px);
 }
 
-@media (max-width: 640px) {
-  .coming-soon {
-    padding: 48px 20px;
-  }
-
-  .coming-soon__message {
-    font-size: 0.9375rem;
-  }
-
-  .coming-soon__cta {
-    padding: 14px 36px;
-    font-size: 0.8125rem;
-  }
+/* ── Privacy policy page + links to it ─────────────────────────────────── */
+.privacy-policy {
+  max-width: 720px;
+  padding-bottom: 64px;
+  color: var(--color-ink-soft);
+  line-height: 1.7;
 }
+.privacy-policy h2 {
+  font-family: var(--font-serif);
+  font-size: 1.625rem;
+  font-weight: 500;
+  color: var(--color-primary);
+  margin: 36px 0 12px;
+}
+.privacy-policy p,
+.privacy-policy ul,
+.privacy-policy address {
+  margin: 0 0 16px;
+}
+.privacy-policy ul { list-style: disc; padding-left: 24px; }
+.privacy-policy li { margin-bottom: 8px; }
+.privacy-policy address { font-style: normal; }
+.privacy-policy__updated { font-size: 0.875rem; }
+.privacy-policy a,
+.contact-form__privacy a {
+  color: var(--color-blue-ink);
+  text-decoration: underline;
+}
+.contact-form__privacy {
+  margin: 0 0 16px;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--color-ink-soft);
+}
+.footer__legal-link {
+  display: inline-block;
+  white-space: nowrap;
+  margin-left: 8px;
+  color: var(--color-bg);
+  text-decoration: underline;
+}
+.footer__legal-link:hover { color: var(--color-blue); }

@@ -65,7 +65,8 @@ export default function Footer() {
 
         <div className="footer__bottom">
           <p className="footer__copy">
-            &copy; {currentYear} Grodzinski Bakery. All rights reserved.
+            &copy; {currentYear} Grodzinski Bakery. All rights reserved.{" "}
+            <Link to="/privacy" className="footer__legal-link">Privacy Policy</Link>
           </p>
           <div className="footer__badges">
             <img

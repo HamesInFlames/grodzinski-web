@@ -13,3 +13,13 @@
 
 ## 2026-12-15 — Dietary filter tests removed
 - The filter UI and Zustand store were removed in `e71af93`. Its spec was testing a feature that no longer exists, so it was deleted, not skipped.
+## 2026-12-15
+
+- **Price list mirrors menuDisplay.ts.** Extras are POS holiday SKUs. Non-Jewish holidays are excluded per client decision of 2026-05-19. Where one SKU has two POS prices, show the lower as "from".
+- **launch-review script uses `sharp`.** `sharp` is already present as a transitive dependency of vite-imagetools. No new package was installed. The script falls back to sha1-only comparison if `sharp` is unavailable.
+- **Duplicate decisions are made by James in launch-review.html.** Decisions are stored in localStorage and exported as JSON. They are not auto-applied.
+
+## 2026-12-28 — Privacy policy
+- Written to PIPEDA (still in force; Bill C-36 is only tabled) and the Privacy Commissioner's openness and cross-border guidance.
+- It describes only what the site really does: Web3Forms, Cloudflare, Railway, Google Maps and Fonts. Update it if any of these change, or if analytics, ordering or a mailing list is added.
+- `main` is the deployed branch. The 2026-12-15 entry treating `live-build` as production was wrong; `main`'s CSS (36s marquee) is kept.

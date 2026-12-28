@@ -30,6 +30,7 @@ delivers straight to email via a hosted relay (see [Forms](#forms)).
 | `/holidays` | Holidays hub | Six holiday cards |
 | `/holidays/:occasion` | Holiday detail | `rosh-sukkot-simchat`, `yom-kippur`, `hanukkah`, `purim`, `shavuot`, `celebration` |
 | `/price-list` | Price list | Printable list of regular + holiday prices |
+| `/privacy` | Privacy policy | Linked from the footer and contact form |
 | `/catering` | Catering | |
 | `/about` | About | |
 | `/visit` | Visit Us | Location, hours, map, and contact form |
@@ -37,9 +38,7 @@ delivers straight to email via a hosted relay (see [Forms](#forms)).
 | `/locations`, `/contact` → `/visit` | redirect | |
 | `*` | 404 | |
 
-> **Production status (Dec 2026):** `live-build` (production) serves the full
-> Holidays pages but still shows a "Coming Soon" placeholder for `/menu`.
-> `main` has the finished configurator menu. See [Branches](#branches).
+> **Production deploys from `main`** (Railway). See [Branches](#branches).
 
 ### Key features
 
@@ -227,8 +226,8 @@ npx lhci autorun             # Lighthouse (if configured)
 
 | Branch | Role |
 |---|---|
-| **`live-build`** | **Production.** Holidays are live; `/menu` is still a "Coming Soon" placeholder. |
-| `main` | Full site including the finished menu. Merging it into `live-build` puts the menu live. |
+| **`main`** | **Production.** Railway deploys every push to `main`. |
+| `live-build` | Old production branch; still has the "Coming Soon" menu. Not deployed. |
 
 ### Favicons
 
@@ -254,8 +253,6 @@ Common "how do I change…" tasks:
   (`src/pages/VisitUs.jsx`) and `src/data/bakeryLocation.js`.
 - **Edit holiday offerings** — update the holidays data/routes under
   `src/routes/` and `src/data/`.
-- **Bring the Menu page online** — merge `main` into `live-build`
-  (replacing the "Coming Soon" menu hub).
 - **Where the contact form goes** — change the recipient by reissuing the
   Web3Forms key for a different inbox; update `VITE_WEB3FORMS_ACCESS_KEY`.
 

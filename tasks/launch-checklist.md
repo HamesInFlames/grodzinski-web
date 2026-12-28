@@ -1,6 +1,7 @@
 # Grodzinski — launch checklist (James)
 
-Audit of the live site (grodzinskinorthbakery.com) on 2026-12-28, production = `live-build` @ `789a31f`.
+Audit of the live site (grodzinskinorthbakery.com) on 2026-12-28, production = `main` @ `f824a6d`.
+**Correction:** Railway deploys `main`, not `live-build` (checked in GitHub deployments and against the live CSS file). Pushing to `main` puts changes live. `live-build` still has the "Coming Soon" menu; don't deploy it.
 Items that need Chris or Carolina were sent to them on WhatsApp. They're listed at the bottom so you can tick them off as replies come in.
 
 ---
@@ -30,18 +31,15 @@ Home page is **25 MB** on mobile. Its main image takes **~20 s** to appear. Ligh
 - [ ] 301 redirect `www.grodzinskinorthbakery.com` → `grodzinskinorthbakery.com`. www currently serves a duplicate copy of the site with a 200.
 - [ ] Optional: enable HSTS. Only `x-content-type-options` is set today.
 
-## 4. Accessibility fixes (done, not live)
-These are on `claude/elegant-bohr-tc12y2`. Re-apply them on top of current `main` and skip merge commit `ee52f3e`, which your own reconciliation replaced:
-- [ ] `cb5476f`: contrast fixes ("View Price List" pill, Visit Us "Today" tag, 404 page) and the gallery dots
-- [ ] `a1d23d4`: tests for the current routes (old holiday slugs passed while testing nothing)
-- [ ] `b8467e1`: sitemap and README
-- [ ] `5892c87`: task files (may conflict; merge by hand)
-- [ ] Run `npm run build`, `npm run typecheck` and `npx playwright test`, then check pages at 1440px and 375px
+## 4. Accessibility, tests, sitemap, README (done, not live)
+- [x] `main` is merged into `claude/elegant-bohr-tc12y2`; the branch is now `main` plus these fixes
+- [ ] Merge the branch into `main` to put them live
 
-## 5. Privacy
-- [ ] Add a short `/privacy` page: what the contact form collects (name, email, phone, message), why, who to contact, and that Web3Forms delivers it by email. Needs Chris's answers (see below).
-- [ ] Add a one-line note under the contact form that links to it
-- [ ] Link it in the footer
+## 5. Privacy (drafted, not live)
+- [x] `/privacy` page, note above the Send button, footer link, sitemap entry
+- [ ] Web3Forms dashboard: confirm the retention setting. The policy says "by default within three years"; shorten it if you can, then update `src/pages/Privacy.jsx`
+- [ ] Chris reads and approves the policy (it names him and makes promises for the bakery)
+- [ ] Federal Bill C-36 would replace PIPEDA. Review the policy if it passes.
 
 ## 6. Smaller clean-ups
 - [ ] Redirect the old holiday URLs (`/holidays/rosh-hashanah`, `/chanukah`, `/sukkot`, ...) to the new pages. They show "Holiday not found" today.
@@ -51,11 +49,10 @@ These are on `claude/elegant-bohr-tc12y2`. Re-apply them on top of current `main
 
 ---
 
-## Waiting on Chris / Carolina (sent on WhatsApp)
-- [ ] Photos: Orange loaf, Lemon Poppy loaf, Hanukkah cookie boxes → `src/data/productPhotoMap.ts` (they currently show "Photo coming soon")
-- [ ] Pesach product list and prices → new holiday section in `src/data/menuDisplay.ts` and `src/data/priceList.ts`
-- [ ] Spelling: "Chalav Yisroel" or "Cholov Yisroel" → `src/components/KosherBanner.tsx`
-- [ ] Email: public address (`north@grodzbakery.com`) vs form inbox (`info@grodzbakery.com`)
-- [ ] Instagram / Facebook / Google reviews links → footer
-- [ ] Privacy answers: who handles privacy questions, and whether form details are used for anything besides replying
-- [ ] Price list corrections from their read-through
+## Chris's answers (2026-12-28)
+- [x] Pesach: closed, no products. No Pesach page.
+- [x] Privacy contact: Chris Placencia, info@tovasbakery.com. Form details used for nothing besides replying.
+- [ ] Instagram and Facebook: yes to both, **links still needed** → footer
+- [ ] One "yes" covers either the kosher spelling or the emails. Confirm "Chalav" (not "Cholov") and that both email addresses are right. Nothing changed for now.
+- [ ] Price list: Chris is working on it
+- [ ] Photos (no answer yet): Orange loaf, Lemon Poppy loaf, Hanukkah cookie boxes

@@ -14,6 +14,7 @@ const About = lazy(() => import("./pages/About"));
 const Catering = lazy(() => import("./pages/Catering"));
 const VisitUs = lazy(() => import("./pages/VisitUs"));
 const NotFound = lazy(() => import("./pages/NotFound"));
+const Privacy = lazy(() => import("./pages/Privacy"));
 const PriceList = lazy(() => import("./pages/PriceList"));
 const MenuLayout = lazy(() => import("./routes/MenuLayout"));
 const MenuHub = lazy(() => import("./routes/MenuHub"));
@@ -85,6 +86,7 @@ export default function App() {
                 <Route path="/gallery" element={<Navigate to="/" replace />} />
                 <Route path="/catering" element={<PageTransition><Catering /></PageTransition>} />
                 <Route path="/price-list" element={<PageTransition><PriceList /></PageTransition>} />
+                <Route path="/privacy" element={<PageTransition><Privacy /></PageTransition>} />
                 <Route path="/about" element={<PageTransition><About /></PageTransition>} />
                 <Route path="/visit" element={<PageTransition><VisitUs /></PageTransition>} />
                 <Route path="/locations" element={<Navigate to="/visit" replace />} />

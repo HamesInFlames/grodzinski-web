@@ -1,5 +1,6 @@
 // src/components/ContactForm.jsx
 import { useState } from "react";
+import { Link } from "react-router-dom";
 
 export default function ContactForm({ 
   onSubmit,
@@ -157,6 +158,11 @@ export default function ContactForm({
           There was an error submitting your message. Please try again or call us directly.
         </div>
       )}
+
+      <p className="contact-form__privacy">
+        We use your details only to reply to you. Our form service may store
+        them outside Canada. See our <Link to="/privacy">Privacy Policy</Link>.
+      </p>
 
       <button 
         type="submit" 

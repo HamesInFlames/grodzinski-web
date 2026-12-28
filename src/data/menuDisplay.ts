@@ -183,7 +183,7 @@ export const MENU_GROUPS: MenuDisplayGroup[] = [
     sections: [
       {
         heading: 'Danishes',
-        items: ['Chocolate Danish', 'Icy Buns', 'Assorted Danish', 'Bufolo Danish', 'Poppy Danish', 'Conchas'],
+        items: ['Chocolate Danish', 'Icy Buns', 'Assorted Danish', 'Buffalo Danish', 'Poppy Danish', 'Conchas'],
       },
       {
         heading: 'Babka',
