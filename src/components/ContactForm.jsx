@@ -101,13 +101,12 @@ export default function ContactForm({
       {showExtendedFields && (
         <>
           <label>
-            Phone Number *
+            Phone Number (optional)
             <input
               type="tel"
               name="phone"
               value={formState.phone}
               onChange={handleChange}
-              required
               disabled={isSubmitting}
               placeholder="(416) 123-4567"
             />

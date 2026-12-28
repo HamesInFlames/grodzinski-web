@@ -38,7 +38,7 @@ Home page is **25 MB** on mobile. Its main image takes **~20 s** to appear. Ligh
 ## 5. Privacy (drafted, not live)
 - [x] `/privacy` page, note above the Send button, footer link, sitemap entry
 - [ ] Web3Forms dashboard: confirm the form's retention is not set to "Never". The policy says up to three years, matching Web3Forms' privacy policy. If you shorten it, update `src/pages/Privacy.jsx`
-- [ ] Decide: make the phone field optional. It is required now, but email is enough to reply, and PIPEDA limits required fields to what is needed.
+- [x] Phone field is now optional (email is enough to reply; PIPEDA limits required fields to what is needed)
 - [ ] Get the registered legal/business name of the bakery and add it to the policy
 - [ ] Chris confirms the promises: 30-day replies, deleting old messages, only necessary staff read the inbox
 - [ ] Chris reads and approves the policy (it names him and makes promises for the bakery)

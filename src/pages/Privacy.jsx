@@ -34,7 +34,8 @@ export default function Privacy() {
         <h2>What we collect</h2>
         <p>When you send us a message through our contact form, we receive:</p>
         <ul>
-          <li>your name, email address and phone number;</li>
+          <li>your name and email address;</li>
+          <li>your phone number, if you choose to give it;</li>
           <li>the type of enquiry you choose, if any; and</li>
           <li>whatever you write in your message.</li>
         </ul>

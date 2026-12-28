@@ -3,7 +3,7 @@
 ## Last session
 - **Date:** 2026-12-28
 - **Tool used:** Claude Code (cloud), branch `claude/elegant-bohr-tc12y2`
-- **What was done:** Merged `main` into the branch. Drafted `/privacy` with a contact form note and footer link. Recorded Chris's answers. Corrected the docs: production deploys from `main`, not `live-build`.
+- **What was done:** Merged `main` into the branch. Made the contact form phone field optional. Drafted `/privacy` with a contact form note and footer link. Recorded Chris's answers. Corrected the docs: production deploys from `main`, not `live-build`.
 - **Verified:** build, typecheck, Playwright 66/66, checked at 1440px and 375px.
 - **What's next:** Chris approves the policy, then merge to `main`. Then image compression and SEO (`tasks/launch-checklist.md`).
 
