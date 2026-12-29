@@ -52,7 +52,7 @@ export default function VariantImage({
             transition={{ duration: 0.4 }}
           >
             <img
-              src="/images/home/logo_trensparent.png"
+              src="/images/home/logo_trensparent.webp"
               alt=""
               aria-hidden="true"
               className="variant-image__brand"

@@ -106,6 +106,7 @@ box in dev.
 | `npm run build` | Production build into `dist/` |
 | `npm run preview` | Serve the built `dist/` locally |
 | `npm run typecheck` | `tsc --noEmit` over `src/` (**not** part of `build`) |
+| `npm run images` | Make the small photo copies (192px, 640px). Run after adding or replacing any photo |
 | `npm run sync-prices` | Sync prices into the catalog (`scripts/sync-prices.mjs`) |
 | `node scripts/generate-catalog.mjs` | Regenerate the product catalog from the CSV (see below) |
 | `npx playwright test` | Run the Playwright suite (e2e + accessibility) |
@@ -248,7 +249,7 @@ Common "how do I change…" tasks:
 - **Swap a product photo** — drop the new image at
   `public/images/products/menu/<group>/` or `holiday/<occasion>/` as `.webp`,
   register it in `scripts/product-image-folders.mjs`, and point the item at
-  it in `src/data/productPhotoMap.ts`.
+  it in `src/data/productPhotoMap.ts`. Then run `npm run images`.
 - **Update hours / address / phone / email** — edit the Visit Us page
   (`src/pages/VisitUs.jsx`) and `src/data/bakeryLocation.js`.
 - **Edit holiday offerings** — update the holidays data/routes under

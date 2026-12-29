@@ -1,5 +1,6 @@
 import { useEffect, useRef, type RefObject } from 'react';
 import { LayoutGrid } from 'lucide-react';
+import { originalOnError, sizedImage } from '@/lib/images';
 import type { GalleryItem } from '@/data/galleryItems';
 
 type Props = {
@@ -61,7 +62,8 @@ export function GalleryThumbnails({
               onClick={() => onSelect(idx)}
             >
               <img
-                src={item.src}
+                src={sizedImage(item.src, 192)}
+                onError={originalOnError(item.src)}
                 alt=""
                 className="gallery-thumbs__image"
                 loading={idx < 5 ? 'eager' : 'lazy'}

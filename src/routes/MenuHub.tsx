@@ -1,3 +1,4 @@
+import { originalOnError, photoSrcSet } from '@/lib/images';
 import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { MENU_GROUPS } from '@/data/menuDisplay';
@@ -17,7 +18,7 @@ export default function MenuHub() {
       <section className="menuhub__hero">
         <div className="menuhub__hero-bg">
           <img
-            src="/images/home/thumbnail_slider (3).png"
+            src="/images/home/thumbnail_slider (3).webp"
             alt="An assortment of freshly baked goods at Grodzinski Bakery"
             className="menuhub__hero-image"
           />
@@ -62,7 +63,10 @@ export default function MenuHub() {
               >
                 <div className="menuhub__card-image">
                   <img
-                    src={group.image || '/images/home/logo_trensparent.png'}
+                    src={group.image || '/images/home/logo_trensparent.webp'}
+                    srcSet={group.image ? photoSrcSet(group.image, 1254) : undefined}
+                    sizes="(max-width: 640px) 92vw, 400px"
+                    onError={group.image ? originalOnError(group.image) : undefined}
                     alt={group.title}
                     loading="lazy"
                   />

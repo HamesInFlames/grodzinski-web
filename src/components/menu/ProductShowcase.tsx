@@ -2,8 +2,9 @@ import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { getItemPhoto } from '@/data/productPhotoMap';
+import { photoSrcSet, sizedImage } from '@/lib/images';
 
-const PLACEHOLDER = '/images/home/logo_trensparent.png';
+const PLACEHOLDER = '/images/home/logo_trensparent.webp';
 
 /** Slide the main image in/out along the direction of travel (next = +1). */
 const slideVariants = {
@@ -32,27 +33,35 @@ interface ShowcaseImageProps {
   alt: string;
   className: string;
   eager?: boolean;
+  /** Small list thumbnail: load the 192px copy instead of the full photo. */
+  thumb?: boolean;
 }
 
 /** Image that swaps to the branded placeholder if the real photo is missing. */
-function ShowcaseImage({ src, alt, className, eager }: ShowcaseImageProps) {
+function ShowcaseImage({ src, alt, className, eager, thumb }: ShowcaseImageProps) {
   const [failed, setFailed] = useState(false);
+  // If a small copy is missing, fall back to the full photo before the logo.
+  const [useOriginal, setUseOriginal] = useState(false);
 
   // Reset the error state when the source changes (e.g. switching flavours).
   useEffect(() => {
     setFailed(false);
+    setUseOriginal(false);
   }, [src]);
 
   const isPlaceholder = failed || !src;
+  const small = !isPlaceholder && !useOriginal;
   return (
     <img
-      src={isPlaceholder ? PLACEHOLDER : src}
+      src={isPlaceholder ? PLACEHOLDER : small && thumb ? sizedImage(src, 192) : src}
+      srcSet={small && !thumb ? photoSrcSet(src, 1122) : undefined}
+      sizes={small && !thumb ? '(max-width: 640px) 80vw, 440px' : undefined}
       alt={alt}
       className={`${className}${isPlaceholder ? ' is-placeholder' : ''}`}
       loading={eager ? 'eager' : 'lazy'}
       decoding="async"
       draggable={false}
-      onError={() => setFailed(true)}
+      onError={() => (small ? setUseOriginal(true) : setFailed(true))}
     />
   );
 }
@@ -237,6 +246,7 @@ export default function ProductShowcase({
                     src={slide.src}
                     alt=""
                     className="product-showcase__option-image"
+                    thumb
                   />
                 </span>
                 <span className="product-showcase__option-label">{slide.label}</span>

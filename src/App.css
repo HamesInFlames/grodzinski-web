@@ -841,7 +841,7 @@ main {
   background-color: var(--color-ink);
   background-image:
     linear-gradient(rgba(31, 20, 16, 0.7), rgba(31, 20, 16, 0.82)),
-    url('/images/home/thumbnail_slider (4).png');
+    url('/images/home/thumbnail_slider (4).webp');
   background-size: cover;
   background-position: center;
 }

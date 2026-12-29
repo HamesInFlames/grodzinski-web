@@ -1,4 +1,5 @@
 // src/pages/Home.jsx
+import { originalOnError, photoSrcSet } from "@/lib/images";
 import { useNavigate } from "react-router-dom";
 import {
   ScrollReveal,
@@ -35,15 +36,15 @@ export default function Home() {
   ];
 
   const certifications = [
-    { image: "/images/certifications/cor-kosher.png", title: "COR Kosher" },
+    { image: "/images/certifications/cor-kosher.webp", title: "COR Kosher" },
     { lines: ["Pas Yisroel", "Chalav Yisroel"] },
-    { image: "/images/certifications/nut-free-black.png", title: "Nut Free" },
+    { image: "/images/certifications/nut-free-black.webp", title: "Nut Free" },
   ];
 
   // Mirror the menu category selection so the titles always correspond.
   const categoryImages = MENU_GROUPS.map((group) => ({
     name: group.title,
-    image: group.image || "/images/home/logo_trensparent.png",
+    image: group.image || "/images/home/logo_trensparent.webp",
     count: group.sections.reduce((sum, s) => sum + s.items.length, 0),
     href: `/menu/${group.id}`,
   }));
@@ -56,7 +57,7 @@ export default function Home() {
           <FadeIn delay={0.1}>
             <h1 className="hero__logo-wrap">
               <img
-                src="/images/home/logo.png"
+                src="/images/home/logo.webp"
                 alt="Grodzinski Bakery"
                 className="hero__logo-img"
               />
@@ -144,6 +145,9 @@ export default function Home() {
                 >
                   <img
                     src={cat.image}
+                    srcSet={photoSrcSet(cat.image, 1254)}
+                    sizes="(max-width: 640px) 92vw, 400px"
+                    onError={originalOnError(cat.image)}
                     alt={cat.name}
                     loading="lazy"
                     className="category-card__image"

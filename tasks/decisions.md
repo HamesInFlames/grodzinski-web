@@ -23,3 +23,8 @@
 - Written to PIPEDA (still in force; Bill C-36 is only tabled) and the Privacy Commissioner's openness and cross-border guidance.
 - It describes only what the site really does: Web3Forms, Cloudflare, Railway, Google Maps and Fonts. Update it if any of these change, or if analytics, ordering or a mailing list is added.
 - `main` is the deployed branch. The 2026-12-15 entry treating `live-build` as production was wrong; `main`'s CSS (36s marquee) is kept.
+
+## 2026-12-29 — Image compression
+- Photos are WebP. Small copies live in `public/images/sized/` and are committed, so the Railway build is unchanged. If a copy is missing, the page falls back to the full photo; a test also catches it.
+- `scripts/build-images.mjs` uses `sharp`, already installed through vite-imagetools. No new package.
+- `logo.png` stays a PNG (shrunk) because social previews and structured data link to it.

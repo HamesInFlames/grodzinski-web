@@ -13,7 +13,7 @@ function About() {
       <section className="about-hero">
         <div className="about-hero__image-wrapper">
           <img
-            src="/images/home/thumbnail_slider (2).png"
+            src="/images/home/thumbnail_slider (2).webp"
             alt="Grodzinski Bakery - Traditional baking"
             className="about-hero__image"
           />

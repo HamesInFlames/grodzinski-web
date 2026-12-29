@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "sync-prices": "node scripts/sync-prices.mjs",
+    "images": "node scripts/build-images.mjs",
     "audit-photos": "node scripts/build-photo-audit.mjs",
     "launch-review": "node scripts/build-launch-review.mjs"
   },

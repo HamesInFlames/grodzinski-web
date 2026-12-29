@@ -6,16 +6,14 @@ Items that need Chris or Carolina were sent to them on WhatsApp. They're listed 
 
 ---
 
-## 1. Speed (biggest problem)
-Home page is **25 MB** on mobile. Its main image takes **~20 s** to appear. Lighthouse Performance is **53**, and pages shift while loading (layout shift 0.28).
-
-- [ ] Convert `public/images/home/*.png` to WebP at the size they're shown. The folder is 32 MB; each `thumbnail_*.png` is ~2.3 MB:
-  - `thumbnail_breaks_rolls.png`, `thumbnail_babkas.png`, `thumbnail_cookies.png`, `thumbnail_challahs.png`, `thumbnail_danishes_sweets.png`, `thumbnail_cakes.png`, `thumbnail_slider*.png`
-  - `logo.png` (1.7 MB), `cor_logo_white.png` (1 MB)
-- [ ] Convert `public/gallery/cake-*.png` to WebP (7.5 MB across 27 files)
-- [ ] Delete `public/images/coming-soon.png` (1.7 MB) once nothing uses it
-- [ ] Add `width`/`height` (or `aspect-ratio`) to home and gallery images to stop the layout shift
-- [ ] Re-run Lighthouse on `/` and `/menu/cakes-loaf` (mobile). Target: Performance 90+, LCP under 2.5 s
+## 1. Speed (images done, not live)
+Home page on a phone: **25.6 MB → 2.4 MB** of images. Lighthouse (local, mobile): main image 48 s → 6 s; score 51 → 60.
+- [x] Used PNGs converted to WebP (35.4 MB → 5.3 MB); originals kept in `archive/originals/`
+- [x] 192px and 640px copies for thumbnails, cards and phones (`npm run images`)
+- [ ] Layout shift 0.28: the footer jumps when a page loads. Give the loading state full height (`LoadingFallback`)
+- [ ] Unused images still in `public/images` (e.g. `coming-soon.png`). Visitors never download them.
+- [ ] "Reduce Motion" users see the kosher banner stacked over the header (existing bug, `src/App.css`)
+- [ ] COR badges show different numbers in the footer and on Home. Confirm the right one with Chris.
 
 ## 2. SEO: Google can only see the home page properly
 - [ ] **Per-page canonical tag.** Every page currently has `<link rel="canonical" href="https://grodzinskinorthbakery.com/">`, so Google treats the menu and holiday pages as copies of the home page.
@@ -37,11 +35,11 @@ Home page is **25 MB** on mobile. Its main image takes **~20 s** to appear. Ligh
 
 ## 5. Privacy (drafted, not live)
 - [x] `/privacy` page, note above the Send button, footer link, sitemap entry
-- [ ] Web3Forms dashboard: confirm the form's retention is not set to "Never". The policy says up to three years, matching Web3Forms' privacy policy. If you shorten it, update `src/pages/Privacy.jsx`
+- [x] (James, 2026-12-29) Web3Forms dashboard: confirm the form's retention is not set to "Never". The policy says up to three years, matching Web3Forms' privacy policy. If you shorten it, update `src/pages/Privacy.jsx`
 - [x] Phone field is now optional (email is enough to reply; PIPEDA limits required fields to what is needed)
 - [ ] Get the registered legal/business name of the bakery and add it to the policy
 - [ ] Chris confirms the promises: 30-day replies, deleting old messages, only necessary staff read the inbox
-- [ ] Chris reads and approves the policy (it names him and makes promises for the bakery)
+- [x] (2026-12-29) Chris reads and approves the policy (it names him and makes promises for the bakery)
 - [ ] Federal Bill C-36 (second reading, Nov 30, 2026) would replace PIPEDA. Review the policy if it passes.
 
 ## 6. Smaller clean-ups

@@ -17,7 +17,7 @@ export default function HolidaysHub() {
       <section className="holidays-hub__hero">
         <div className="holidays-hub__hero-bg">
           <img
-            src="/images/home/thumbnail_slider (3).png"
+            src="/images/home/thumbnail_slider (3).webp"
             alt="Freshly baked goods and platters at Grodzinski Bakery"
             className="holidays-hub__hero-image"
           />

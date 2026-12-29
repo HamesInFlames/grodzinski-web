@@ -12,7 +12,7 @@ export default function Footer() {
           {/* Brand */}
           <div className="footer__brand">
             <img
-              src="/images/home/logo_white.png"
+              src="/images/home/logo_white.webp"
               alt="Grodzinski Bakery"
               className="footer__wordmark-img"
               loading="lazy"
@@ -70,7 +70,7 @@ export default function Footer() {
           </p>
           <div className="footer__badges">
             <img
-              src="/images/home/cor_logo.png"
+              src="/images/home/cor_logo.webp"
               alt="COR Kosher Certified"
               className="footer__badge"
               loading="lazy"

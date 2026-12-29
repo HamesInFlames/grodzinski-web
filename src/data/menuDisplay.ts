@@ -65,7 +65,7 @@ export const MENU_GROUPS: MenuDisplayGroup[] = [
     id: 'breads',
     title: 'Breads',
     photo: 'breads.jpg',
-    image: '/images/home/thumbnail_breaks_rolls.png',
+    image: '/images/home/thumbnail_breaks_rolls.webp',
     sections: [
       {
         heading: 'Bagels',
@@ -88,11 +88,11 @@ export const MENU_GROUPS: MenuDisplayGroup[] = [
     id: 'challah-bilkas',
     title: 'Challahs & Bilkas',
     photo: 'challah.jpg',
-    image: '/images/home/thumbnail_challahs.png',
+    image: '/images/home/thumbnail_challahs.webp',
     sections: [
       {
         heading: 'Challah',
-        assortedImage: '/images/home/thumbnail_challahs.png',
+        assortedImage: '/images/home/thumbnail_challahs.webp',
         items: [
           'Square',
           'Square Sesame',
@@ -117,7 +117,7 @@ export const MENU_GROUPS: MenuDisplayGroup[] = [
     id: 'cakes-loaf',
     title: 'Cakes & Loaf',
     photo: 'cakes.jpg',
-    image: '/images/home/thumbnail_cakes.png',
+    image: '/images/home/thumbnail_cakes.webp',
     sections: [
       {
         heading: 'Cakes',
@@ -145,7 +145,7 @@ export const MENU_GROUPS: MenuDisplayGroup[] = [
     id: 'cookies-sweets',
     title: 'Cookies & Sweets/Savories',
     photo: 'cookies.jpg',
-    image: '/images/home/thumbnail_cookies.png',
+    image: '/images/home/thumbnail_cookies.webp',
     sections: [
       {
         heading: 'Cookies',
@@ -179,7 +179,7 @@ export const MENU_GROUPS: MenuDisplayGroup[] = [
     id: 'danishes-babkas',
     title: 'Danishes & Babkas',
     photo: 'danishes-babkas.jpg',
-    image: '/images/home/thumbnail_danishes_sweets.png',
+    image: '/images/home/thumbnail_danishes_sweets.webp',
     sections: [
       {
         heading: 'Danishes',
@@ -238,7 +238,7 @@ export const HOLIDAY_SECTIONS: HolidayDisplaySection[] = [
     description:
       'Crown babka, honey loaf and cake, and thoughtful gift baskets and cookie boxes to share before and after the fast.',
     photo: 'holiday-yom-kippur.jpg',
-    image: '/images/home/thumbnail_babkas.png',
+    image: '/images/home/thumbnail_babkas.webp',
     items: ['Crown Babka', 'Honey Loaf', 'Honey Cake', 'Gift Baskets', 'Gift Cookie Boxes'],
   },
   {

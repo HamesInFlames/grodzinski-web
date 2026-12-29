@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState, type MouseEvent } from 'react';
 import { AnimatePresence, motion, type PanInfo } from 'motion/react';
 import { ArrowLeft, ChevronLeft, ChevronRight, X } from 'lucide-react';
+import { originalOnError, sizedImage } from '@/lib/images';
 import type { GalleryItem } from '@/data/galleryItems';
 
 type Mode = 'grid' | 'single';
@@ -195,7 +196,8 @@ export function GalleryLightbox({ items, open, onClose }: Props): React.ReactEle
                     aria-label={`View ${item.title ?? item.alt} larger`}
                   >
                     <img
-                      src={item.src}
+                      src={sizedImage(item.src, 640)}
+                      onError={originalOnError(item.src)}
                       alt={item.alt}
                       loading="lazy"
                       decoding="async"

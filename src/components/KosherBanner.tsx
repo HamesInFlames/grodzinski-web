@@ -4,7 +4,7 @@ interface Badge {
 }
 
 const BADGES: Badge[] = [
-  { label: 'COR Certified', image: '/images/certifications/cor-kosher.png' },
+  { label: 'COR Certified', image: '/images/certifications/cor-kosher.webp' },
   { label: 'Nut Free' },
   { label: 'Pas Yisroel' },
   { label: 'Chalav Yisroel' },

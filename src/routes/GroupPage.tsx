@@ -64,7 +64,7 @@ export default function GroupPage() {
         ) : (
           <div className="group-page__photo-placeholder" aria-hidden="true">
             <img
-              src="/images/home/logo_trensparent.png"
+              src="/images/home/logo_trensparent.webp"
               alt=""
               className="group-page__empty-brand"
             />

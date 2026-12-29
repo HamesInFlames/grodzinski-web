@@ -39,7 +39,7 @@ function VisitUs() {
       <section className="visit-hero">
         <div className="visit-hero__image-wrapper">
           <img
-            src="/images/home/thumbnail_slider.png"
+            src="/images/home/thumbnail_slider.webp"
             alt="Grodzinski Bakery"
             className="visit-hero__image"
           />

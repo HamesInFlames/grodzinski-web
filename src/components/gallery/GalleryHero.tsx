@@ -1,6 +1,7 @@
 import type { KeyboardEvent } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import type { UseEmblaCarouselType } from 'embla-carousel-react';
+import { originalOnError, photoSrcSet } from '@/lib/images';
 import type { GalleryItem } from '@/data/galleryItems';
 
 type EmblaViewportRef = UseEmblaCarouselType[0];
@@ -70,6 +71,9 @@ export function GalleryHero({
                   >
                     <img
                       src={item.src}
+                      srcSet={photoSrcSet(item.src, 819)}
+                      sizes="(max-width: 640px) 75vw, 520px"
+                      onError={originalOnError(item.src)}
                       alt={item.alt}
                       className="gallery-hero-carousel__image"
                       loading={isActive || isNeighbour ? 'eager' : 'lazy'}

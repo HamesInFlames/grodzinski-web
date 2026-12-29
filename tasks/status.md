@@ -1,6 +1,11 @@
 # Session Status — Grodzinski Bakery website
 
 ## Last session
+- **Date:** 2026-12-29
+- **What was done:** Image compression (home page on a phone 25.6 MB to 2.4 MB). Chris approved the privacy policy. Verified: build, typecheck, Playwright 70/70, all 19 pages compared before/after at 1440px and 375px, no broken images.
+- **What's next:** James reviews, then merge the branch to `main` (deploys).
+
+## Previous: 2026-12-28
 - **Date:** 2026-12-28
 - **Tool used:** Claude Code (cloud), branch `claude/elegant-bohr-tc12y2`
 - **What was done:** Merged `main` into the branch. Made the contact form phone field optional. Drafted `/privacy` with a contact form note and footer link. Recorded Chris's answers. Corrected the docs: production deploys from `main`, not `live-build`.

@@ -8,7 +8,7 @@ export default function Catering() {
       title: "Breakfast & Brunch Platters",
       description: "Start your morning event with our fresh breakfast selection: assorted bagels with cream cheese and spreads, danishes, muffins, croissants, and fresh fruit platters. Add yogurt parfaits or mini quiches for a complete spread.",
       idealFor: "morning meetings, brunch events, office gatherings",
-      image: "/images/home/breakfast_brunch_bagels.png"
+      image: "/images/home/breakfast_brunch_bagels.webp"
     },
     {
       title: "Scoop Platters",
@@ -20,25 +20,25 @@ export default function Catering() {
       title: "Sandwich & Wrap Platters",
       description: "Freshly prepared sandwiches and wraps made with our signature breads. Choose from a variety of fillings: deli meats, vegetarian, dairy, or vegan options. All sandwiches include fresh vegetables and are cut for easy serving.",
       idealFor: "lunch meetings, picnics, casual events",
-      image: "/images/home/sandwich_wrap_platter.png"
+      image: "/images/home/sandwich_wrap_platter.webp"
     },
     {
       title: "Baked Goods & Cookie Trays",
       description: "Impress your guests with beautifully arranged trays of our finest cookies, rugelach, brownies, and mini pastries. Perfect for dessert tables, afternoon gatherings, or as a sweet finish to any meal.",
       idealFor: "dessert tables, celebrations, office parties",
-      image: "/images/home/baked_goods_cookie_tray.png"
+      image: "/images/home/baked_goods_cookie_tray.webp"
     },
     {
       title: "Challah & Bread Baskets",
       description: "Beautifully arranged baskets featuring our famous challahs, specialty loaves, dinner rolls, and artisan breads. Perfect for Shabbat dinners, holiday meals, or any gathering where fresh bread is a must.",
       idealFor: "Shabbat dinners, holiday tables, family gatherings",
-      image: "/images/home/challah_bread_basket.png"
+      image: "/images/home/challah_bread_basket.webp"
     },
     {
       title: "Fruit & Vegetable Platters",
       description: "Fresh, colorful fruit platters and vegetable crudité arrangements with dips. A healthy and refreshing addition to any event, beautifully presented and ready to serve.",
       idealFor: "health-conscious events, buffets, summer gatherings",
-      image: "/images/home/fruit_vegetable_platter.png"
+      image: "/images/home/fruit_vegetable_platter.webp"
     },
     {
       title: "Custom Event Packages",
@@ -54,7 +54,7 @@ export default function Catering() {
       <section className="catering-hero">
         <div className="catering-hero__image-wrapper">
           <img
-            src="/images/home/thumbnail_slider (3).png"
+            src="/images/home/thumbnail_slider (3).webp"
             alt="Catering platters at Grodzinski Bakery"
             className="catering-hero__image"
           />
@@ -147,7 +147,7 @@ export default function Catering() {
             <ScrollReveal direction="right" delay={0.2}>
               <div className="catering-order-info__image">
                 <img
-                  src="/images/home/large_cookie_danish_platter.png"
+                  src="/images/home/large_cookie_danish_platter.webp"
                   alt="Beautiful catering platter"
                   loading="lazy"
                   className="catering-order-info__img"

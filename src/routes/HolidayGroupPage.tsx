@@ -67,7 +67,7 @@ export default function HolidayGroupPage() {
       {categories.length === 0 ? (
         <div className="group-page__empty">
           <img
-            src="/images/home/logo_trensparent.png"
+            src="/images/home/logo_trensparent.webp"
             alt=""
             aria-hidden="true"
             className="group-page__empty-brand"
